@@ -122,7 +122,7 @@
     "lint-staged": "^17.0.0",
     "npm-package-json-lint": "^9.0.0",
     "nx": "22.7.5",
-    "prettier": "^3.6.2",
+    "prettier": "^3.10.2",
     "rimraf": "^6.0.1",
     "start-server-and-test": "^3.0.11",
     "ts-jest": "^29.4.0",
