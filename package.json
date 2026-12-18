@@ -146,7 +146,7 @@
     "@nestjs/core": "^11.1.0",
     "@nestjs/platform-express": "^11.1.0",
     "@nx/angular": "22.7.5",
-    "axios": "^1.13.6",
+    "axios": "^1.22.0",
     "reflect-metadata": "^0.1.13",
     "rxjs": "^7.8.0",
     "zone.js": "0.16.1"
