@@ -95,7 +95,7 @@
     "@typescript-eslint/eslint-plugin": "^8.45.0",
     "@typescript-eslint/parser": "^8.45.0",
     "@typescript-eslint/utils": "^8.45.0",
-    "angular-eslint": "21.4.0",
+    "angular-eslint": "22.8.0",
     "babel-loader": "^10.1.0",
     "babel-plugin-istanbul": "^7.0.1",
     "cspell": "^10.7.0",
